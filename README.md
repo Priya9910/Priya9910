@@ -18,16 +18,9 @@ I'm a passionate Python Full Stack Developer who enjoys building modern, respons
 
 ## 💻 Tech Stack
 
-* 🐍 Python
-* 🌐 Django
-* ⚛️ React
-* 📜 JavaScript
-* 🎨 HTML5
-* 🎨 CSS3
-* 💨 Tailwind CSS
-* 🗄️ MySQL
-* 🔗 Git
-* 🐙 GitHub
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,django,react,js,html,css,tailwind,mysql,git,github,vscode" />
+</p>
 
 ---
 
