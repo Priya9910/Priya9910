@@ -1,0 +1,52 @@
+# Hi 👋, I'm Priya Singh
+
+## 🐍 Python Full Stack Developer
+
+I'm a passionate Python Full Stack Developer who enjoys building modern, responsive, and user-friendly web applications. I love learning new technologies and improving my development skills through real-world projects.
+
+---
+
+## 🚀 About Me
+
+* 🌱 Currently learning advanced Python Full Stack Development
+* 💻 Interested in Web Development and Software Engineering
+* 🎯 Goal: Become a Professional Full Stack Developer
+* 📚 Always learning new technologies and building projects
+* 💼 Open to Internship and Full-Time Opportunities
+
+---
+
+## 💻 Tech Stack
+
+* 🐍 Python
+* 🌐 Django
+* ⚛️ React
+* 📜 JavaScript
+* 🎨 HTML5
+* 🎨 CSS3
+* 💨 Tailwind CSS
+* 🗄️ MySQL
+* 🔗 Git
+* 🐙 GitHub
+
+---
+
+## 📂 Featured Projects
+
+* 🎓 Student Management System
+* 🌦️ Weather Application
+* 💼 Personal Portfolio Website
+* ☕ Coffee Shop Website
+* 💬 AI Chatbot
+
+---
+
+## 📫 Connect With Me
+
+* 📧 Email: *d.priya0826@gmail.com*
+* 💼 LinkedIn: *www.linkedin.com/in/priya-singh-6b2b9926b*
+* 🐙 GitHub: https://github.com/Priya9910
+
+---
+
+⭐ Thanks for visiting my profile! Happy Coding! 🚀
