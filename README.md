@@ -36,9 +36,11 @@ I'm a passionate Python Full Stack Developer who enjoys building modern, respons
 
 ## 📫 Connect With Me
 
-* 📧 Email: *d.priya0826@gmail.com*
-* 💼 LinkedIn: *www.linkedin.com/in/priya-singh-6b2b9926b*
-* 🐙 GitHub: https://github.com/Priya9910
+## 📫 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-Priya9910-181717?style=for-the-badge&logo=github)](https://github.com/Priya9910)
+
+[![Gmail](https://img.shields.io/badge/Gmail-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-d.priya0826@gmail.com)
 
 ---
 
