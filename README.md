@@ -49,4 +49,14 @@ I'm a passionate Python Full Stack Developer who enjoys building modern, respons
 
 ---
 
+## 📊 GitHub Stats
+
+![Priya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Priya9910&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Priya9910&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Priya9910&theme=tokyonight)
+
+---
+
 ⭐ Thanks for visiting my profile! Happy Coding! 🚀
